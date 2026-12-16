@@ -1,0 +1,47 @@
+{
+  "name": "@doksansekiz/next-pg-rls",
+  "version": "1.0.0",
+  "description": "Serverless-ready PostgreSQL Row-Level Security (RLS), atomic transaction, and connection-pool toolkit for Next.js App Router on Vercel, Neon & Supabase.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.test.json --noEmit",
+    "test": "tsc -p tsconfig.test.json && node --test .test-dist/test/*.test.js"
+  },
+  "keywords": [
+    "nextjs",
+    "postgresql",
+    "rls",
+    "row-level-security",
+    "vercel",
+    "serverless",
+    "typescript",
+    "multi-tenant"
+  ],
+  "author": "DoksanSekiz Yazılım Hizmetleri <https://www.doksansekiz.net.tr>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/doksansekiz/next-pg-rls.git"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  }
+}
